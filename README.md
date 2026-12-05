@@ -20,6 +20,7 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
+```
 module boolfun (
 input wire A, 
 input wire B, 
@@ -29,7 +30,9 @@ output wire F
 ); 
 assign F = (~B & ~D)|(B & D) ;    // F = B'D' + BD 
 endmodule
+```
 ## TestBench Program
+```
 module boolfun_tb;
 
 reg A, B, C, D;
@@ -75,6 +78,7 @@ initial begin
 end
 
 endmodule
+```
 ## Truth Table
  
 <img width="622" height="675" alt="EXPT-1 bool fun" src="https://github.com/user-attachments/assets/a146f308-4339-44e7-a30b-1f25c8f1c9f5" />
